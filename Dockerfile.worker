@@ -1,0 +1,22 @@
+# Isolated render worker base image (M3 wires durable queue consumption & sandboxing).
+# Runs strictly as non-root with zero inbound ports and minimal system surface.
+FROM python:3.12-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      ffmpeg \
+      ca-certificates \
+    && rm -rf /var/lib/apt/lists/* \
+    && groupadd --system worker \
+    && useradd --system --gid worker --no-create-home --shell /usr/sbin/nologin worker
+
+RUN mkdir -p /work && chown worker:worker /work
+WORKDIR /work
+
+USER worker
+
+# Placeholder entrypoint until M3 durable worker loop is added.
+CMD ["python3", "-c", "print('Brilliant P isolated render worker image ready (M1 base)')"]

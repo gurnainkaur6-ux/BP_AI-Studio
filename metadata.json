@@ -1,0 +1,6 @@
+{
+  "name": "Brilliant P AI Video Studio",
+  "description": "Multi-user production video studio supporting topic-to-video, whiteboard draw-on, Manim code animations, and lossless trimming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

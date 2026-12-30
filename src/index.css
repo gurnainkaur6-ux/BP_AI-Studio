@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #0c0a09;
+  color: #f5f5f4;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+}
+
+/* Light mode theme overrides (dark studio remains default) */
+html.theme-light {
+  color-scheme: light;
+}
+
+html.theme-light body {
+  background-color: #f6f5f2;
+  color: #1c1917;
+}
+
+html.theme-light .bg-stone-950,
+html.theme-light .bg-stone-950\/60,
+html.theme-light .bg-stone-950\/70,
+html.theme-light .bg-stone-950\/80,
+html.theme-light .bg-stone-950\/90 {
+  background-color: #ffffff;
+}
+
+html.theme-light .bg-stone-900,
+html.theme-light .bg-stone-900\/40,
+html.theme-light .bg-stone-900\/60,
+html.theme-light .bg-stone-900\/70 {
+  background-color: #f3f1ed;
+}
+
+html.theme-light .bg-stone-800,
+html.theme-light .bg-stone-800\/70 {
+  background-color: #e7e5e0;
+}
+
+html.theme-light .border-stone-800,
+html.theme-light .border-stone-800\/80,
+html.theme-light .border-stone-700,
+html.theme-light .border-stone-700\/80 {
+  border-color: #d6d3cd;
+}
+
+html.theme-light .divide-stone-800 > :not(:first-child) {
+  border-color: #e2dfd9;
+}
+
+html.theme-light .text-stone-100,
+html.theme-light .text-stone-200 {
+  color: #1c1917;
+}
+
+html.theme-light .text-stone-300 {
+  color: #44403c;
+}
+
+html.theme-light .text-stone-400 {
+  color: #57534e;
+}
+
+html.theme-light .text-stone-500 {
+  color: #57534e;
+}
+
+html.theme-light .text-amber-200,
+html.theme-light .text-amber-300 {
+  color: #92400e;
+}
+
+html.theme-light .text-purple-200,
+html.theme-light .text-purple-300 {
+  color: #6b21a8;
+}
+
+html.theme-light .text-emerald-200,
+html.theme-light .text-emerald-300 {
+  color: #065f46;
+}
+
+html.theme-light .text-red-200,
+html.theme-light .text-red-300 {
+  color: #991b1b;
+}
+
+html.theme-light .bg-amber-500\/15 {
+  background-color: #fef3c7;
+}
+
+html.theme-light .bg-purple-500\/15,
+html.theme-light .bg-purple-600\/20 {
+  background-color: #f3e8ff;
+}
+
+html.theme-light .from-stone-900 {
+  --tw-gradient-from: #f6f4f0 var(--tw-gradient-from-position);
+}
+
+html.theme-light .to-stone-950 {
+  --tw-gradient-to: #ffffff var(--tw-gradient-to-position);
+}
+
+html.theme-light .hover\:bg-stone-900:hover,
+html.theme-light .hover\:bg-stone-800:hover {
+  background-color: #ebe8e2;
+}
+
+html.theme-light .hover\:text-stone-100:hover {
+  color: #0c0a09;
+}
+
+html.theme-light input::placeholder,
+html.theme-light textarea::placeholder {
+  color: #6b655f;
+}
+
